@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CineMatch
 
 React + Vite movie discovery app with a dark cinematic UI.
@@ -20,3 +21,7 @@ npm run dev
 ```
 
 This MVP uses sample movie data and poster URLs. Backend, database and persistent authentication are not yet connected.
+=======
+# Cine-Match
+college work
+>>>>>>> 0819d80d9ac4f4f9489a7ad052f1b9e08a06b7c2
